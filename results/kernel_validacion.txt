@@ -1,0 +1,3 @@
+n_muestra=300
+ll_fixed_mean=-13.986165
+ll_mdep_mean=-14.204770
